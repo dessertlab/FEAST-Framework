@@ -2,7 +2,7 @@
 
 **Fusing Evidence Across Static Analysis Tools for CWE-Specific Vulnerability Detection**
 
-This repository contains experiments reported in the PhD Thesis "Investigating and Improving Trustworthiness of Vulnerability Detection".
+This repository contains experiments reported in the PhD Thesis "*Investigating and Improving Trustworthiness of Vulnerability Detection*".
 
 Multi-language vulnerability dataset pipeline. Collects, normalises, and synthesises labelled code samples from 24 public sources across C/C++, Java, and Python, each annotated with CWE IDs from the MITRE catalogue. Then runs a full fusion experiment that calibrates per-tool reliability and compares every fusion strategy under cross-validation.
 
